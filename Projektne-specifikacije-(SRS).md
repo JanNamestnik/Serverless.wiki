@@ -1,4 +1,4 @@
-<h3>Kazalo vsebine:</h3>  
+Kazalo vsebine: 
   <ol>
     <li>
       <a href="#Uvod">Uvod</a>
