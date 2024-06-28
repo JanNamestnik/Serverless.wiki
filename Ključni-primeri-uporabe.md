@@ -1,13 +1,13 @@
 <strong>Kazalo vsebine: </strong>
   <ol>
-    <li><a href="#Filtriranje-Dogodkov-na-Zemljevidu">Filtriranje Dogodkov na Zemljevidu</a></li>
-    <li><a href="#Potrditev-Udeležbe-na-Dogodku">Potrditev Udeležbe na Dogodku</a></li>
-    <li><a href="#Pregled-na-grafu">Pregled Trenutno Najbolj Aktualnih Dogodkov na Grafu</a></li>
-    <li><a href="#Pregled-Dogodkov">Pregled Dogodkov, Ki Jih Lahko Ustvari Prijavljen Uporabnik</a></li>
-    <li><a href="#Branje-Podrobnosti-o-Dogodku">Branje Podrobnosti o Dogodku</a></li>
+    <li><a href="#Filtriranje-Dogodkov-na-Zemljevidu">Filtriranje dogodkov na zemljevidu</a></li>
+    <li><a href="#Potrditev-Udeležbe-na-Dogodku">Potrditev udeležbe na dogodku</a></li>
+    <li><a href="#Pregled-na-grafu">Pregled trenutno najbolj aktualnih dogodkov na grafu</a></li>
+    <li><a href="#Pregled-Dogodkov">Pregled dogodkov, ki jih lahko ustvari prijavljen uporabnik</a></li>
+    <li><a href="#Branje-Podrobnosti-o-Dogodku">Branje podrobnosti o dogodku</a></li>
   </ol>
 
-<h2 id="Filtriranje-Dogodkov-na-Zemljevidu">Primer uporabe 1: Filtriranje Dogodkov na Zemljevidu</h2>
+<h2 id="Filtriranje-Dogodkov-na-Zemljevidu">Primer uporabe 1: Filtriranje dogodkov na zemljevidu</h2>
 
 Kaj uporabnik želi narediti:
 
@@ -34,7 +34,7 @@ Rezultat:
 
 - Uporabnik vidi filtrirane dogodke na zemljevidu in lahko izbere tiste, ki ga zanimajo za več podrobnosti.
 
-<h2 id="Potrditev-Udeležbe-na-Dogodku">Primer uporabe 2: Potrditev Udeležbe na Dogodku</h2>
+<h2 id="Potrditev-Udeležbe-na-Dogodku">Primer uporabe 2: Potrditev udeležbe na dogodku</h2>
 
 Kaj uporabnik želi narediti:
 
@@ -59,7 +59,7 @@ Rezultat:
 
 - Uporabnik je uspešno potrdil svojo udeležbo na dogodku in prejme potrebne informacije za udeležbo.
 
-<h2 id="Pregled-na-grafu">Primer uporabe 3: Pregled Trenutno Najbolj Aktualnih Dogodkov na Grafu</h2>
+<h2 id="Pregled-na-grafu">Primer uporabe 3: Pregled trenutno najbolj aktualnih dogodkov na grafu</h2>
 
 Kaj uporabnik želi narediti:
 
@@ -86,7 +86,7 @@ Rezultat:
 
 - Uporabnik ima vizualen pregled najbolj aktualnih dogodkov in lahko hitro dostopa do dodatnih informacij o njih.
 
-<h2 id="Pregled-Dogodkov">Primer uporabe 4: Pregled Dogodkov, Ki Jih Lahko Ustvari Prijavljen Uporabnik</h2>
+<h2 id="Pregled-Dogodkov">Primer uporabe 4: Pregled dogodkov, ki jih lahko ustvari prijavljen uporabnik</h2>
 
 Kaj uporabnik želi narediti:
 
@@ -113,7 +113,7 @@ Rezultat:
 
 - Uporabnik lahko ustvari nov dogodek in ga objavi v sistemu, kjer bo viden tudi drugim uporabnikom.
 
-<h2 id="Branje-Podrobnosti-o-Dogodku">Primer uporabe 5: Branje Podrobnosti o Dogodku</h2>
+<h2 id="Branje-Podrobnosti-o-Dogodku">Primer uporabe 5: Branje podrobnosti o dogodku</h2>
 
 Kaj uporabnik želi narediti:
 
