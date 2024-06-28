@@ -1,4 +1,4 @@
-<h3>Kazalo vsebine:</h3>
+Kazalo vsebine:
   <ol>
     <li><a href="#Filtriranje-Dogodkov-na-Zemljevidu">Filtriranje Dogodkov na Zemljevidu</a></li>
     <li><a href="#Potrditev-Udeležbe-na-Dogodku">Potrditev Udeležbe na Dogodku</a></li>
