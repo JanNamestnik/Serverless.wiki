@@ -1,1 +1,1 @@
-Celotna dokumentacija za delovanje podatkovne baze se nahaja na na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Spletno%20programiranje/Spletno%20programiranje.md#Vzpostavitev-podatkovne-baze)
+Celotna dokumentacija za delovanje podatkovne baze se nahaja na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Spletno%20programiranje/Spletno%20programiranje.md#Vzpostavitev-podatkovne-baze)
