@@ -1,1 +1,1 @@
-asd
+Celotna dokumentacija za delovanje in uporabo spletnega vmesnika se nahaja na na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Principi%20programskih%20jezikov/Principi%20programskih%20jezikov.md)
