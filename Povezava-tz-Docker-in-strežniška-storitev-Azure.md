@@ -1,1 +1,1 @@
-sdf
+Celotna dokumentacija za delovanje in uporabo Dockerja in strežniške storitve Azure se nahaja na na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Sistemska%20administracija/Sistemska%20administracija.md)
