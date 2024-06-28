@@ -122,7 +122,7 @@ Digitalni dvojček bo vključeval:
 - Varnostna zaščita za osebne podatke uporabnikov.
 - Visoka razpoložljivost in zanesljivost sistema.
 
-<h3 id="#Nefunkcionalne-zahteve">3.4 Nefunkcionalne zahteve</h3>
+<h3 id="Nefunkcionalne-zahteve">3.4 Nefunkcionalne zahteve</h3>
 
 - Sistem mora podpirati visoko število sočasnih uporabnikov.
 - Hitra odzivnost aplikacij.
