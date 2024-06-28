@@ -1,1 +1,1 @@
-Celotna dokumentacija za delovanje in uporabo spletne aplikacije se nahaja na na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Spletno%20programiranje/Spletno%20programiranje.md)
+Celotna dokumentacija za delovanje in uporabo spletne aplikacije se nahaja na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Spletno%20programiranje/Spletno%20programiranje.md)
