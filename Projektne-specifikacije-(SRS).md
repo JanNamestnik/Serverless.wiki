@@ -1,5 +1,4 @@
-<!-- TABLE OF CONTENTS -->
-<details>
+
   <summary>Kazalo vsebine</summary>
   <ol>
     <li>
@@ -35,4 +34,3 @@
          <li><a href="#Nefunkcionalne-zahteve">3.4 Nefunkcionalne zahteve</a></li>
     </ul>
   </ol>
-</details>
