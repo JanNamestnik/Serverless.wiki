@@ -8,7 +8,7 @@
 
 <h2 id="Sistemska-administracija">1. Sistemska administracija</h2>
 
-Navodila za namestitev in uporabo za povezavo z Docker aplikacijo in strežniško storitvijo se nahajajo na naslednjem linku --> [Navodila](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Sistemska%20administracija/Sistemska%20administracija.md#getting-started)
+Navodila za namestitev in uporabo za povezavo z Docker aplikacijo in strežniško storitvijo Azure se nahajajo na naslednjem linku --> [Navodila](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Sistemska%20administracija/Sistemska%20administracija.md#getting-started)
 
 <h2 id="Prevajanje-programskih-jezikov">2. Prevajanje programskih jezikov</h2>
 
