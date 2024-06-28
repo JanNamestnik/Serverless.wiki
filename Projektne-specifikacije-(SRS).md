@@ -1,5 +1,3 @@
-
-  <summary>Kazalo vsebine</summary>
   <ol>
     <li>
       <a href="#Uvod">Uvod</a>
