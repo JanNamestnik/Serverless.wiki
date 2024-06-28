@@ -1,1 +1,1 @@
-Celotna dokumentacija za opis in uporaba domensko specifičnega jezika CityDSL se nahaja na na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Prevajanje%20programskih%20jezikov/Prevajanje%20programskih%20jezikov.md)
+Celotna dokumentacija za opis in uporaba domensko specifičnega jezika CityDSL se nahaja na naslednjem linku --> [Dokumentacija](https://github.com/JanNamestnik/Serverless/blob/devel/Dokumentacija/Prevajanje%20programskih%20jezikov/Prevajanje%20programskih%20jezikov.md)
